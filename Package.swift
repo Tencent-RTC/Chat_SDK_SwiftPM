@@ -18,28 +18,28 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ImSDK_Plus",
-            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.1.7834/ImSDK_Plus_9.1.7834.xcframework.zip",
-            checksum: "6fc6bcca2cb1804e2e8b0ad51ae98310599f4fe613888b090fe12477823a5bc2"
+            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.2.7954/ImSDK_Plus_9.2.7954.xcframework.zip",
+            checksum: "547b6eda43eea6a3701a0102ab613571d98aa790b822d3c0cd8126df12d424fc"
         ),
         .binaryTarget(
             name: "ImSDK_Plus_Swift",
-            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.1.7834/ImSDK_Plus_Swift_9.1.7834.xcframework.zip",
-            checksum: "766d24fbc1dbc41a5ef7df5f671b560b9aae7a89e65d901642efea85fb9febb6"
+            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.2.7954/ImSDK_Plus_Swift_9.2.7954.xcframework.zip",
+            checksum: "da6b63f79310e4357391627cc0ddc0ee1b140c97be2472811f2b8b30a236d63d"
         ),
         .binaryTarget(
             name: "TIMQuicPlugin",
-            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.1.7834/TIMQuicPlugin_9.1.7834.xcframework.zip",
-            checksum: "61f2d5794c98eb1f6b36d2820ac4ed34bb415617fd746c39a964a9e65d2c4d49"
+            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.2.7954/TIMQuicPlugin_9.2.7954.xcframework.zip",
+            checksum: "df184f4332fa70fcd4615fc6469762928a56b1147c17e25ef1d55bba98df5bf2"
         ),
         .binaryTarget(
             name: "TIMAdvancedEncryptionPlugin",
-            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.1.7834/TIMAdvancedEncryptionPlugin_9.1.7834.xcframework.zip",
-            checksum: "bac68c50e2b608fbbf25621d19d3facf65482baaa56bbbbe65c4686fa97316c1"
+            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.2.7954/TIMAdvancedEncryptionPlugin_9.2.7954.xcframework.zip",
+            checksum: "7b579e504bbf223cccd2c34c9927c0bcc366ece90b50141f186e5a9898af13e1"
         ),
         .binaryTarget(
             name: "ImSDKForMac_Plus",
-            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.1.7834/ImSDKForMac_Plus_9.1.7834.xcframework.zip",
-            checksum: "6c3fbd919deeb7fe84190583ff239542144416c605d303b40613dbe45e30e391"
+            url: "https://im.sdk.cloud.tencent.cn/download/plus/9.2.7954/ImSDKForMac_Plus_9.2.7954.xcframework.zip",
+            checksum: "29e9fb9668f7c19d9d10de929761173e12a6c9324749beb283702837b8dd95e2"
         )
     ]
 )
